@@ -1,0 +1,18 @@
+repository: serhii/youtube-webapp-tweaks
+commit: d4706212fee0cd2b54bd2455fc7fbe26619e08e2
+date: 2026-12-01T21:05:14+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Match the Shorts guide entry in every interface language
+The entry has no href, and the name is 'YouTube Shorts' in the Ukrainian
+interface, so the old exact match missed it. The check now finds the word
+anywhere in the label and falls back to the logo path, which no language
+changes. The early CSS rule uses a substring title match.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
