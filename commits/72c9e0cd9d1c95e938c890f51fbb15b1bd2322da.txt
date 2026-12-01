@@ -1,0 +1,24 @@
+repository: serhii/youtube-webapp-tweaks
+commit: 72c9e0cd9d1c95e938c890f51fbb15b1bd2322da
+date: 2026-12-01T20:42:32+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Fix the player host and the icon box, add news shelf removal
+- Fill mode: YouTube moves the player to #full-bleed-container in narrow
+  windows. The extension now names the live host in data-ywt-host, so it
+  never stretches the empty container and never pushes the player away.
+- The scrim lives inside the watch page: the free space is inert at every
+  aspect, the player stays above it.
+- Icon: 24px content inside YouTube's own 8/12px padding, so the button
+  matches its neighbours; the red pressed state stays.
+- The player redraws the control bar after the geometry change, so the bar
+  follows the video at 640x480 ... 2560x1080.
+- New: the news shelf is hidden; new switch and self-check line.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com

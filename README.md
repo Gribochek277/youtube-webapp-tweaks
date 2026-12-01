@@ -1,7 +1,7 @@
 > Sanitized mirror of Forgejo `serhii/youtube-webapp-tweaks`. Source code is not published here.
 >
 > Commit texts: `commits/`. Need the code? Email: sergeyalpatov1@gmail.com
-> Source: Forgejo `serhii/youtube-webapp-tweaks` | Synced: 2026-12-01T18:10:15Z
+> Source: Forgejo `serhii/youtube-webapp-tweaks` | Synced: 2026-12-01T18:42:37Z
 
 ---
 
@@ -9,7 +9,7 @@
 
 A Brave extension for the YouTube web app. The extension does three tasks:
 
-- It hides Shorts.
+- It hides Shorts and the news shelf.
 - It adds a fill-width mode to the player.
 - It gives a message about a YouTube layout change.
 
@@ -45,6 +45,14 @@ The extension opens the URL `/shorts/<ID>` as a usual video.
 ![Popup window](docs/screenshot-popup.png)
 
 Push the extension icon to stop one function. The page changes immediately. A reload is not necessary.
+
+### News shelf
+
+The extension removes the news shelf from the home page and from the results of a query.
+The shelf name is different in each interface language.
+The extension reads the shelf header and compares it with a list of names.
+
+Set `Hide the news shelf` to off in the popup to keep the shelf.
 
 ### Fill-width mode
 
@@ -94,6 +102,7 @@ Push `Copy report` to put the result and the last problems on the clipboard.
 
 - The extension operates on `www.youtube.com` only.
 - The extension operates in the top frame only.
+- The extension finds the news shelf only with a known header name. For a new interface language, add the name to the list.
 - The fill-width mode operates on a video page only.
 - The extension shows a window in the page. It does not use a system message.
 - A vertical YouTube page for a phone is not a target.
@@ -122,6 +131,7 @@ Close the mode and open it again. Give the data from `Copy report`.
 | `src/content/main.js` | Start sequence, page observer, navigation handler. |
 | `src/content/styles.css` | All page styles, scoped to html classes. |
 | `src/content/features/shorts.js` | Shorts detection, Shorts removal, report. |
+| `src/content/features/news.js` | News shelf detection and removal. |
 | `src/content/features/fill.js` | Player button, geometry, black overlay. |
 | `src/content/features/redirect.js` | `/shorts/<ID>` to `/watch?v=<ID>`. |
 | `src/content/lib/alerts.js` | Message window, report text, clipboard. |
