@@ -1,0 +1,20 @@
+repository: serhii/youtube-webapp-tweaks
+commit: b837f65d9e6dd57aa06ceb7ca49a346222ecd2e2
+date: 2026-12-01T20:09:50+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+YouTube webapp tweaks: hide Shorts, fill-width player mode, layout alerts
+- Hides Shorts shelves, separate Shorts items and the sidebar entry.
+- Opens /shorts/<id> as a normal /watch page.
+- Adds a button next to fullscreen: player fills the window width,
+  the free space becomes a black, click-absorbing surface. Esc exits.
+- Reports a layout change with a copyable diagnostic in the page.
+- Popup with switches, self-check and a report export.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
